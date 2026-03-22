@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Work Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header: logo on the left, title centered -->
+  <header class="app-header">
+    <div class="header-left">
+      <img src="assets/logo.png" alt="Logo" class="logo" />
+    </div>
+    <h1 class="header-title">Daily Work Tracker</h1>
+    <div class="header-right"></div>
+  </header>
+
+  <!-- Calendar -->
+  <main class="calendar-wrap">
+    <div class="calendar-card">
+      <div class="nav-row">
+        <button id="prevMonth" class="nav-btn" aria-label="Previous Month">‹</button>
+        <h2 id="monthYear" class="month-title">Month YYYY</h2>
+        <button id="nextMonth" class="nav-btn" aria-label="Next Month">›</button>
+      </div>
+
+      <div class="weekdays" id="weekdays">
+        <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div>
+        <div>Thu</div><div>Fri</div><div>Sat</div>
+      </div>
+
+      <div class="days-grid" id="daysGrid"></div>
+    </div>
+  </main>
+
+  <!-- Modal: To-Do List -->
+  <div id="taskModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <h3 class="modal-title">📋 To-Do List</h3>
+
+      <div id="taskList" class="task-list">
+        <!-- tasks render here -->
+      </div>
+
+      <div class="task-add">
+        <input id="taskInput" class="task-input" type="text" placeholder="Enter task…" />
+        <button id="addTaskBtn" class="btn add-btn">Add Task</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <button id="downloadHistoryBtn" class="btn download-btn">📥 Download History</button>
+    <span class="copyright">© Tech By Samruddhi </span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
